@@ -3,19 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Data Anggota</title>
+    <title>Data Anggota - Tech Community</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <a href="index.html">Halaman |</a>
-    <a href="data.html">Data Anggota |</a>
-    <a href="multimedia.html">Multimedia</a>
-    <h1>Form Data</h1>
-    <h2>Nama Lengkap</h2>
-    <input type="text" placeholder="Nama Lengkap">
-    <div>
-    <h2>Email</h2>
-    <input type="email" placeholder="Email">
-    
-</div>
+    <nav>
+        <a href="index.html">Kembali ke Home</a>
+    </nav>
+
+    <h1>Form Pendaftaran Anggota</h1>
+    <form id="registrationForm">
+        <label>Nama Lengkap:</label><br>
+        <input type="text" id="nama" required placeholder="Masukkan nama lengkap"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" id="email" required placeholder="name@example.com"><br><br>
+
+        <label>Bidang Minat:</label><br>
+        <select id="minat">
+            <option value="Web Development">Web Development</option>
+            <option value="Data Science">Data Science</option>
+            <option value="Cyber Security">Cyber Security</option>
+        </select><br><br>
+
+        <button type="submit">Daftar Sekarang</button>
+    </form>
+
+    <div id="resultDisplay" style="margin-top: 20px; font-weight: bold;"></div>
+
+    <script src="script.js"></script>
 </body>
 </html>

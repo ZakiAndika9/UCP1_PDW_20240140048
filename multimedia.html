@@ -3,13 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Multimedia</title>
+    <title>Multimedia - Tech Community</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <a href="index.html">Halaman |</a>
-    <a href="data.html">Data Anggota |</a>
-    <a href="multimedia.html">Multimedia</a>
-    <h1>Multimedia</h1>
-    <source src="Video/video.mp4">
+    <nav>
+        <a href="index.html">Home</a> | 
+        <a href="data.html">Data Anggota</a> | 
+        <a href="multimedia.html">Multimedia</a>
+    </nav>
+
+    <h1>Galeri Multimedia</h1>
+
+    <div class="media-container">
+        <h3>Gambar Komunitas</h3>
+        <img id="mainImage" src="https://png.pngtree.com/png-clipart/20210321/original/pngtree-technology-logo-template-png-image_6139771.jpg" alt="Tech" width="400">
+        <br>
+        <button onclick="changeImage()">Ganti Gambar</button>
+    </div>
+
+    <div class="media-container">
+        <h3>Video Tutorial</h3>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/0oA1Z6UKM5M?si=SGaIaoXCqqywEZgG" frameborder="0" allowfullscreen></iframe>
+    </div>
+
+    <div class="media-container">
+        <h3>Podcast Tech</h3>
+        <audio id="myAudio">
+            <source src="audio/music.mp3" type="audio/mpeg">
+            alt=Browser kamu tidak mendukung audio.
+        </audio>
+        <br>
+        <button onclick="playAudio()">Play</button>
+        <button onclick="pauseAudio()">Pause</button>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
